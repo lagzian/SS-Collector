@@ -8,11 +8,11 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/lagzian/SS-Collector?style=for-the-badge&logo=github&color=yellow)](https://github.com/lagzian/SS-Collector/stargazers)
 [![Last Update](https://img.shields.io/github/last-commit/lagzian/SS-Collector?style=for-the-badge&color=blue&label=Updated)](https://github.com/lagzian/SS-Collector/commits/main)
-[![Configs](https://img.shields.io/badge/configs-192?style=for-the-badge&color=green)](configs/)
+[![Configs](https://img.shields.io/badge/configs-176?style=for-the-badge&color=green)](configs/)
 [![License](https://img.shields.io/badge/license-MIT?style=for-the-badge&color=green)](LICENSE)
 [![Telegram](https://img.shields.io/badge/Telegram-@lagzian-blue?style=for-the-badge&logo=telegram)](https://t.me/lagzian)
 
-> 🔍 **192 working configs** across 31 countries • auto-tested every 2h • dead configs & political ads dropped
+> 🔍 **176 working configs** across 31 countries • auto-tested every 2h • dead configs & political ads dropped
 
 </div>
 
@@ -49,9 +49,9 @@ https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/subscription
 
 | Protocol | Working | Subscribe |
 |:--------:|:-------:|:---------:|
-| 🌐 **VLESS** | 78 | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/mixed/vless.b64) |
-| 🌐 **SS** | 107 | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/mixed/ss.b64) |
-| 🌐 **TROJAN** | 7 | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/mixed/trojan.b64) |
+| 🌐 **VLESS** | 66 | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/mixed/vless.b64) |
+| 🌐 **SS** | 102 | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/mixed/ss.b64) |
+| 🌐 **TROJAN** | 8 | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/mixed/trojan.b64) |
 
 ---
 
@@ -122,32 +122,32 @@ These upstream lists refresh independently every 4 hours with political promo no
 | 🇦🇪 **AE** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ae/vless.b64">vless×2</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ae/all.b64) |
 | 🇦🇱 **AL** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/al/ss.b64">ss×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/al/all.b64) |
 | 🇦🇹 **AT** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/at/ss.b64">ss×2</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/at/all.b64) |
-| 🇨🇦 **CA** | 18 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ca/ss.b64">ss×5</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ca/trojan.b64">trojan×2</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ca/vless.b64">vless×11</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ca/all.b64) |
-| 🇨🇭 **CH** | 3 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ch/ss.b64">ss×3</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ch/all.b64) |
+| 🇨🇦 **CA** | 14 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ca/ss.b64">ss×4</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ca/trojan.b64">trojan×2</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ca/vless.b64">vless×8</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ca/all.b64) |
+| 🇨🇭 **CH** | 4 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ch/ss.b64">ss×3</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ch/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ch/all.b64) |
 | 🇨🇾 **CY** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/cy/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/cy/all.b64) |
-| 🇩🇪 **DE** | 24 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/de/ss.b64">ss×8</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/de/trojan.b64">trojan×1</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/de/vless.b64">vless×15</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/de/all.b64) |
+| 🇩🇪 **DE** | 21 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/de/ss.b64">ss×5</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/de/trojan.b64">trojan×1</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/de/vless.b64">vless×15</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/de/all.b64) |
 | 🇪🇸 **ES** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/es/ss.b64">ss×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/es/all.b64) |
 | 🇫🇮 **FI** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fi/ss.b64">ss×1</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fi/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fi/all.b64) |
-| 🇫🇷 **FR** | 8 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fr/ss.b64">ss×6</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fr/vless.b64">vless×2</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fr/all.b64) |
+| 🇫🇷 **FR** | 10 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fr/ss.b64">ss×6</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fr/trojan.b64">trojan×1</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fr/vless.b64">vless×3</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/fr/all.b64) |
 | 🇬🇧 **GB** | 13 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/gb/ss.b64">ss×11</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/gb/vless.b64">vless×2</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/gb/all.b64) |
 | 🇬🇷 **GR** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/gr/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/gr/all.b64) |
-| 🇭🇰 **HK** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/hk/ss.b64">ss×2</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/hk/all.b64) |
+| 🇭🇰 **HK** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/hk/ss.b64">ss×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/hk/all.b64) |
 | 🇭🇷 **HR** | 3 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/hr/vless.b64">vless×3</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/hr/all.b64) |
 | 🇮🇳 **IN** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/in/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/in/all.b64) |
-| 🇮🇹 **IT** | 12 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/it/ss.b64">ss×11</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/it/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/it/all.b64) |
-| 🇯🇵 **JP** | 25 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/jp/ss.b64">ss×25</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/jp/all.b64) |
-| 🇰🇷 **KR** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/kr/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/kr/all.b64) |
+| 🇮🇹 **IT** | 11 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/it/ss.b64">ss×11</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/it/all.b64) |
+| 🇯🇵 **JP** | 24 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/jp/ss.b64">ss×24</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/jp/all.b64) |
+| 🇰🇷 **KR** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/kr/ss.b64">ss×1</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/kr/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/kr/all.b64) |
+| 🇰🇿 **KZ** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/kz/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/kz/all.b64) |
 | 🇱🇰 **LK** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/lk/vless.b64">vless×2</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/lk/all.b64) |
 | 🇱🇹 **LT** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/lt/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/lt/all.b64) |
 | 🇲🇾 **MY** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/my/trojan.b64">trojan×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/my/all.b64) |
-| 🇳🇱 **NL** | 22 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/nl/ss.b64">ss×17</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/nl/vless.b64">vless×5</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/nl/all.b64) |
-| 🇳🇴 **NO** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/no/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/no/all.b64) |
-| 🇵🇱 **PL** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/pl/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/pl/all.b64) |
+| 🇳🇱 **NL** | 21 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/nl/ss.b64">ss×18</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/nl/vless.b64">vless×3</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/nl/all.b64) |
+| 🇳🇴 **NO** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/no/vless.b64">vless×2</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/no/all.b64) |
+| 🇵🇱 **PL** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/pl/vless.b64">vless×2</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/pl/all.b64) |
 | 🇷🇸 **RS** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/rs/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/rs/all.b64) |
-| 🇷🇺 **RU** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ru/ss.b64">ss×1</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ru/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/ru/all.b64) |
-| 🇸🇪 **SE** | 6 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/se/ss.b64">ss×1</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/se/vless.b64">vless×5</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/se/all.b64) |
-| 🇸🇬 **SG** | 17 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/sg/ss.b64">ss×3</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/sg/trojan.b64">trojan×3</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/sg/vless.b64">vless×11</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/sg/all.b64) |
-| 🇺🇸 **US** | 16 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/us/ss.b64">ss×7</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/us/vless.b64">vless×9</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/us/all.b64) |
+| 🇸🇪 **SE** | 4 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/se/ss.b64">ss×1</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/se/vless.b64">vless×3</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/se/all.b64) |
+| 🇸🇬 **SG** | 12 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/sg/ss.b64">ss×3</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/sg/trojan.b64">trojan×3</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/sg/vless.b64">vless×6</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/sg/all.b64) |
+| 🇺🇸 **US** | 12 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/us/ss.b64">ss×7</a>  <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/us/vless.b64">vless×5</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/us/all.b64) |
 | 🇻🇳 **VN** | 1 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/vn/vless.b64">vless×1</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/vn/all.b64) |
 | 🇿🇦 **ZA** | 2 | <a href="https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/za/ss.b64">ss×2</a> | [Subscribe](https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/za/all.b64) |
 
@@ -161,4 +161,4 @@ These upstream lists refresh independently every 4 hours with political promo no
 
 ⚠️ Educational use only. No warranty. Use at your own risk.
 
-*Generated 2026-12-11 11:17 UTC by GitHub Actions.*
+*Generated 2026-12-12 04:54 UTC by GitHub Actions.*
